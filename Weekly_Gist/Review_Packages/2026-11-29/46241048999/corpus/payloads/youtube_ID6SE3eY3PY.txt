@@ -1,0 +1,25 @@
+Danny Lambert, who leads GTM engineering at LangChain, talks with Julia Schottenstein about the GTM agent his team built on Deep Agents. It started by drafting personalized emails for inbound leads and is now one central agent with 47 graphs that half the company uses every week. Danny walks through how requests are routed by role before they reach the harness, and how LangSmith Engine found a change that made the contact enrichment flow about 40% cheaper. The agent now drives about 46 meetings a week at $170 per meeting, and its drafted replies go out in under three minutes, against five and a half hours when a rep writes them.
+
+Chapters:
+0:00 What the GTM agent does
+1:21 Meet Danny Lambert and the GTM engineering team
+1:58 How it started as an SDR email agent
+3:40 An operating system for GTM work
+6:03 Why the team built a dedicated agent UI
+10:54 How half the company ended up using it
+13:59 One central agent vs everyone using Codex or Claude Cowork
+18:14 The architecture behind one agent with 47 graphs
+20:45 What Managed Deep Agents handles for the team
+22:15 How LangSmith Engine cut contact enrichment cost by 40%
+26:20 The Paid Media Agent and Content Studio
+31:08 Encoding brand voice and taste into skills
+33:22 Measuring agent ROI with jobs to be done
+37:08 Should your company build a GTM engineering team
+42:45 Where the agent goes next with voice and autonomy
+45:40 Advice for getting started
+
+Resources:
+→ How we built LangChain's GTM Agent: https://www.langchain.com/blog/how-we-built-langchains-gtm-agent
+→ Deep Agents: https://docs.langchain.com/oss/python/deepagents/overview
+→ LangSmith Engine: https://www.langchain.com/langsmith/engine
+→ How we built LangChain's Paid Media Agent: https://www.langchain.com/blog/paid-media-agent

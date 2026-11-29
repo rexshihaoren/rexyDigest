@@ -1,0 +1,20 @@
+Content Studio is the design agent LangChain runs in Slack, and it's now open source. It has made over 3,000 assets for us, including work for some of our biggest launches. Every graphic it makes is an HTML page and every video is an animation timeline, so the work stays editable and on-brand.
+We walk through how it's built, then deploy it to a Slack workspace in three steps. Once it's live, we hand it our brand book, save the brand to its memory, and ask for a launch card in three sizes. Then it takes a 30-second launch film from a storyboard in Paper to the final render, picking up notes from the thread along the way.
+Content Studio runs on Deep Agents, LangChain's open-source agent harness, and Managed Deep Agents runs it in production on LangSmith with a sandbox for every Slack thread. Fork the repo below to deploy your own.
+
+Chapters: 
+0:00 Our design agent is now open source 
+0:22 How Content Studio is built on Deep Agents 
+1:26 Set up your LangSmith API key and LLM Gateway 
+1:58 Deploy to Slack with Managed Deep Agents 
+2:32 Teach the agent your brand 
+2:49 Memory and your brand folder 
+3:20 Make a launch card in three sizes 
+3:47 Make a launch film from a storyboard 
+4:28 Add skills and fork the repo
+
+Resources: 
+→ Content Studio repo: https://github.com/langchain-ai/design-agent
+→ How we built our design agent: https://www.langchain.com/blog/design-agent 
+→ Deploy guide: https://docs.langchain.com/langsmith/python/managed-deep-agents-design-agent 
+→ GTM Engineering Live, How We Built Our Design Agent: https://events.langchain.com/on-demand/91086a89-64ea-4dbd-b076-75b829a11816

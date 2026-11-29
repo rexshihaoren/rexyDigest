@@ -1,0 +1,23 @@
+Seán Roche, Education Engineer at LangChain, walks through how he and Daniel Shea tested TypeSafe AI's Jev as a judge for agent evals, in this talk from the LangChain SF Meetup with TypeSafe AI. They stored five frozen traces from a Deep Agents weather agent in LangSmith and scored them 100 times with Jev and three LLM judges (GPT-5.6 Luna, GPT-5.6 Terra, and Claude Sonnet 4.6). On a continuous 0 to 1 score, the LLM judges' mean variance was 92 to 913 times Jev's, and Jev was also the quickest and cheapest judge they tested.
+
+Chapters:
+0:00 Jev as a judge and how the experiment started
+1:23 What agent evals are
+2:23 Code-based evaluators and their limits
+3:44 LLM-as-a-judge and who evaluates the evaluator
+5:05 Why Jev's primitives look like evaluators
+6:16 Jev evaluators in LangSmith
+6:48 The setup with Deep Agents and LangSmith experiments
+8:33 Accuracy versus precision
+9:28 Consistency on binary pass or fail scores
+10:09 Continuous scores and the 92x to 913x variance gap
+11:12 Cost and latency results
+12:19 Why eval cost matters for monitoring
+13:21 Limits of a small test and why alignability matters
+14:53 Where to find the blog and the GitHub repo
+
+Resources:
+→ Jev as a judge blog post, with the repo and setup: https://www.langchain.com/blog/jev-agent-evals-langsmith
+→ LangSmith evaluation: https://www.langchain.com/langsmith/evaluation
+→ Deep Agents: https://www.langchain.com/deep-agents
+→ Jev docs from TypeSafe AI: https://docs.typesafe.ai/introduction

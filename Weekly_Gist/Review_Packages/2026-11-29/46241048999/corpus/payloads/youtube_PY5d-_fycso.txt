@@ -1,0 +1,22 @@
+Jess Weng from LangChain Academy plays an escape room video game that teaches Deep Agents, LangChain's open-source agent harness, as you go. Polly, a deep agent, helps her find the password to a haunted manor where every room is a folder and every object is a file, and each clue turns on something the harness does, from grep keeping the context window clear to asking a human before opening a risky trunk. In the second half, Jess walks through each concept from the game and how it works in Deep Agents and LangSmith.
+
+Chapters:
+0:00 A video game that teaches Deep Agents
+1:26 The first clue with file system tools and memory
+4:09 Reading the diary fills the context window
+7:38 Finding the hidden lockbox with ls
+9:22 The power cut starts a new thread
+10:07 Sandboxes and evals in the bathroom
+13:23 Human in the loop before opening the trunk
+14:54 Long term memory and the Watcher's trace
+17:44 Who is locked in the attic
+19:50 Deep dive on file system tools
+21:44 How Deep Agents manage the context window
+23:10 Scratch space and memory that outlasts a thread
+25:18 Human in the loop and sandboxes
+27:12 Evals and tracing in LangSmith
+
+Resources:
+→ Introduction to Deep Agents on LangChain Academy: https://academy.langchain.com/courses/foundation-introduction-to-deepagents/
+→ Deep Agents docs: https://docs.langchain.com/oss/python/deepagents/overview
+→ LangSmith: https://www.langchain.com/langsmith

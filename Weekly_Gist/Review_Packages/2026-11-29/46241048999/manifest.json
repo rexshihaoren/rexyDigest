@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "run_id": "46241048999",
+  "source_sha": "c959e85786081c0a7682e09fec2969796c5c3968",
+  "window": "2026-11-22/2026-11-29",
+  "artifacts": {
+    "gist": "Weekly_Gist/Weekly_Gist_2026-11-29.md",
+    "brief": "Weekly_Gist/Weekly_Brief_2026-11-29.md"
+  },
+  "generator_config": "config/generator.toml",
+  "files": {
+    "Weekly_Gist/Weekly_Brief_2026-11-29.md": "23089ba4ad2884ffb4a4dca36d340f0eaad44300e76c202c1ce03bc9449b8fb7",
+    "Weekly_Gist/Weekly_Gist_2026-11-29.md": "f7e16ed2199615871378211d73e1ac1877605881ffc31f6bab422876a4c09cce",
+    "config/generator.toml": "49b194f37480503ffc57f63378bd2ef3f3013334094c4013a4bc348a2019e2c7",
+    "corpus/items.jsonl": "488843f95cef75f0f4d5b6e423d63030bae2359790c1c1d958590dcd36710ebc",
+    "corpus/payloads/arxiv_2611.34656.txt": "e22f98ce2a5fa7f1c90f8e5d2c0fb9d3295e978a3cd32e391e1e0019de592ee5",
+    "corpus/payloads/arxiv_2611.34739.txt": "57ac715a990d4a54b3efe31cf1411abf89a4fbfe36fba103c1511f107b9ec764",
+    "corpus/payloads/arxiv_2611.34830.txt": "9d5fd62b7b0217392cf2c840f2702c9708d2afa76ad247f4ed66cf604040c912",
+    "corpus/payloads/rss_urn_latent-space_post_post_da868ce2-6565-4f67-8686-e33c78bee319.txt": "a8326405ed7efb68fa656c92ad3f6d9f2d364248eeaf6cd1cdceca51529d069f",
+    "corpus/payloads/youtube_9mNnoPdT0q0.txt": "49831fdc40e5d889dd01002d8853d0ac7ca625fda51fb080ab08c6e967b05ea7",
+    "corpus/payloads/youtube_ID6SE3eY3PY.txt": "90b8bb88a450d79f10117d002f22409f1a2a83804c69f63b5b93e2cda96e7829",
+    "corpus/payloads/youtube_PY5d-_fycso.txt": "3af4bb96819228b63b0707be0edaf297168aa73a3be82ed710e789b23d1aaec0",
+    "corpus/payloads/youtube_emId9_O2sU8.txt": "423ee2f320eadc8dccaae90b0babfc6badb57226cc527106dfb9349399ec87fb",
+    "corpus/runs/Run_20261129T080700Z.json": "202b452b3ab04e016caa0a5943468580263e1e6a9e6b731afb0cb056033b2d8e",
+    "corpus/runs/Run_20261129T080723Z.json": "273138352cb553489bd6194b5800075086d594a684057bd87a5d732058ed82db",
+    "corpus/selections/Selection_2026-11-29.jsonl": "595d2c4d58c24740bbfbc597884c9edd940f5d791b287c693572a1b90c7a04da"
+  }
+}
