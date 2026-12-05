@@ -1,0 +1,18 @@
+Lesson 1 of Building and Deploying Managed Agents, a free LangChain Academy course. Libraries like Deep Agents get you from an idea to a working agent quickly, and the harder questions start when that agent has to run in production for real users. This overview splits a production agent into three parts and shows which two of them Managed Deep Agents handles for you.
+
+You write the business logic, the part that makes the agent yours, such as its instructions and tools. The Deep Agents harness and the runtime come with it, and one command creates a LangSmith deployment with durable runs, so a crash halfway through a task doesn't lose the work.
+
+Chapters:
+0:00 Why getting an agent into production is hard
+0:29 What Managed Deep Agents does
+0:43 The three parts of a production agent
+0:59 What an agent harness does
+1:15 What the runtime gives your agent
+1:37 What you build and what comes with it
+1:52 Deploying to LangSmith with one command
+
+Resources:
+→ Building and Deploying Managed Agents course: https://academy.langchain.com/courses/managed-agents
+→ Managed Deep Agents docs: https://docs.langchain.com/langsmith/python/managed-deep-agents-overview
+→ Deep Agents: https://www.langchain.com/deep-agents
+→ LangSmith: https://www.langchain.com/langsmith

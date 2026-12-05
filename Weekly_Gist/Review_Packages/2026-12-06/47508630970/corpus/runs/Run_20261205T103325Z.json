@@ -1,0 +1,36 @@
+{
+  "kind": "ingestion",
+  "run_id": "20261205T103325Z",
+  "window": "2026-11-29/2026-12-06",
+  "started_at": "2026-12-05T10:33:25.166090Z",
+  "finished_at": "2026-12-05T10:33:54.539957Z",
+  "adapters": [
+    {
+      "name": "arxiv",
+      "config_sha": "45e014a7d8f5cdc2",
+      "items_yielded": 61,
+      "items_new": 61,
+      "items_updated": 0,
+      "duration_s": 5.173,
+      "errors": []
+    },
+    {
+      "name": "rss",
+      "config_sha": "5414a38e0b1d33f7",
+      "items_yielded": 30,
+      "items_new": 30,
+      "items_updated": 0,
+      "duration_s": 1.723,
+      "errors": []
+    },
+    {
+      "name": "youtube",
+      "config_sha": "87e347ff79ad3497",
+      "items_yielded": 27,
+      "items_new": 27,
+      "items_updated": 0,
+      "duration_s": 22.471,
+      "errors": []
+    }
+  ]
+}

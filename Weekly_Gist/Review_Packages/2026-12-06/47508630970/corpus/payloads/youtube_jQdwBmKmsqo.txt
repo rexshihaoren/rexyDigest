@@ -1,0 +1,19 @@
+Ben Tannyhill, Product Manager for LangSmith Engine, introduces Engine Goals. You tell Engine the outcome you want from your agent, and Engine uses that goal to decide which traces to investigate and which improvements to recommend.
+
+In the demo, Ben works on an example go-to-market agent whose drafted sales emails need a lot of edits before reps send them. He asks Engine to make the emails better, and Engine turns that request into a metric it can track, the share of emails reps send without edits. Engine then compares runs where reps edited the draft with runs where they sent it as written. It finds drafts that describe product capabilities the team doesn't support yet and recommends a change to the drafting instructions, ready to deploy.
+
+LangSmith Engine is a persistent agent in LangSmith that investigates your production traces and recommends changes to your agent. Engine Goals is in public beta, and Engine is free for new LangSmith Plus users through the end of 2026.
+
+Chapters:
+0:00 What are Engine Goals in LangSmith
+0:17 A sales email agent whose drafts need too many edits
+0:44 How to set a goal for your agent in LangSmith Engine
+1:06 How Engine analyzes traces against your goal
+1:55 How to review the fix Engine recommends
+2:26 How Engine tracks progress toward your goal
+2:46 How to try Engine Goals
+
+Resources:
+→ LangSmith Engine: https://www.langchain.com/langsmith/engine
+→ Blog: Toward goal-oriented agent improvement with LangSmith Engine: [BLOG URL]
+→ LangSmith Engine docs: https://docs.langchain.com/langsmith/engine-goals

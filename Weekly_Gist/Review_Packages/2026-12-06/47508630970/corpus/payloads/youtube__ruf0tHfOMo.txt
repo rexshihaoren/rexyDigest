@@ -1,0 +1,6 @@
+How do agents remember the right information at the right time? A model doesn't know private or recent information, so an agent has to search for it, much like a student in an open-book exam. Jess Weng, Education Engineer at LangChain, walks through the three places retrieval goes wrong and what Deep Agents, LangChain's open source agent harness, does about each one.
+
+The full lesson is part of the free Deep Agents course on LangChain Academy.
+https://academy.langchain.com/courses/foundation-introduction-to-deepagents
+
+#DeepAgents #AgentHarness #AgentMemory
