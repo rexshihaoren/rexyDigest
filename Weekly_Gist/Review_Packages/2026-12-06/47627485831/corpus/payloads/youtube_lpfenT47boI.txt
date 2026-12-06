@@ -1,0 +1,16 @@
+A model doesn't know private or recent information, and its context window can't hold everything, so an agent has to search for what it needs when it needs it. This video walks through the three ways that retrieval goes wrong and a fix for each, with examples from Deep Agents, LangChain's open-source agent harness. Deep Agents reads large files about 100 lines at a time and offloads any tool result over about 20,000 tokens to a file, so the agent keeps its context window for the work.
+
+Chapters:
+0:00 Why agents need to retrieve context
+0:20 Searching efficiently with glob and grep
+0:46 Semantic search with a vector store
+1:06 Reading large files a page at a time
+1:28 Returning file paths instead of full results
+1:50 Filtering wrong results with subagents
+2:16 Prompt injection and out of date results
+2:35 Recap and the Deep Agents course
+
+Resources:
+→ Introduction to Deep Agents, a free LangChain Academy course: https://academy.langchain.com/courses/foundation-introduction-to-deepagents/
+→ Deep Agents docs: https://docs.langchain.com/oss/python/deepagents/overview
+→ Deep Agents on GitHub: https://github.com/langchain-ai/deepagents

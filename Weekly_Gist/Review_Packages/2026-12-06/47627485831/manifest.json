@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "run_id": "47627485831",
+  "source_sha": "c75860da8ca9f1235acafe47f30c5664d4803320",
+  "window": "2026-11-29/2026-12-06",
+  "artifacts": {
+    "gist": "Weekly_Gist/Weekly_Gist_2026-12-06.md",
+    "brief": "Weekly_Gist/Weekly_Brief_2026-12-06.md"
+  },
+  "generator_config": "config/generator.toml",
+  "files": {
+    "Weekly_Gist/Weekly_Brief_2026-12-06.md": "e8349b14f8d5b1f63036d167e2333b60215ac2c6296ac3403bdac823718d8eee",
+    "Weekly_Gist/Weekly_Gist_2026-12-06.md": "61f1b89162f2e423e2d40bd3860ed59cc8778a29174d13eeeadc13c17c70e11c",
+    "config/generator.toml": "49b194f37480503ffc57f63378bd2ef3f3013334094c4013a4bc348a2019e2c7",
+    "corpus/items.jsonl": "22ea1be46806eda0a3b7a80789688d5e59d5161d1a549d6cbe0315f5fdb074c1",
+    "corpus/payloads/arxiv_2612.05556.txt": "e3f1e9c407fe7c85ded9903b045ae3e5ae290b0190f2737a2c8a03c3c32d4034",
+    "corpus/payloads/arxiv_2612.06015.txt": "8de2403c23e1f8752625f3a871652c8485dd30982e88ce0e6f30328118ad5d18",
+    "corpus/payloads/arxiv_2612.06312.txt": "8b53a47225aeac4389fa346df7739e7fb884a893e3fcfc80d3adb3fb7aef7a46",
+    "corpus/payloads/rss_urn_latent-space_post_pod_ep_01a23f3d-c179-7886-a294-334b61bfce00.txt": "830e524ad63f0a09054e8000dc9fdda8e664a655f59772f3e321d28c19afae0f",
+    "corpus/payloads/rss_urn_latent-space_post_pod_ep_01a248d3-1efc-74ce-a997-6bbad7e2a971.txt": "96b5d0c23e435ff304d75720403c9d68a7786884039c7b6135b155c2b06af801",
+    "corpus/payloads/youtube_XIuZWuY_MB0.txt": "2a5b98db7136f39502ca3d096b21fa8fba87b4f45f43dfaab0785b1da578b470",
+    "corpus/payloads/youtube_lpfenT47boI.txt": "607f5be0926ca838e2b82be453e80edca08ac860653cb5acb7d3632d8731d200",
+    "corpus/payloads/youtube_vajWLt7JWyc.txt": "770b00fa3e30cb357eadfe797f39353709593073bc833c6628b5ad18d1ebb539",
+    "corpus/runs/Run_20261206T082209Z.json": "44692c712a9d2de8ca81b122efdb99810fba26dc0d0a4b13f1c87a3d906410a2",
+    "corpus/runs/Run_20261206T082240Z.json": "7d3cbaea4cf5ad856302ce5f67b637a8652fcead1642799f00b9d0842b38dd85",
+    "corpus/selections/Selection_2026-12-06.jsonl": "a2d26146e372b23f5875830213fa9ed315f397bc0eae7e9f12c2c9c1e005c682"
+  }
+}

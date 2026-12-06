@@ -1,0 +1,15 @@
+Traditional software tests assume the same input always gives the same result, and agents break that assumption. The same input can produce different outputs across runs, and an agent can reach the right answer through a flawed sequence of tool calls. This new LangChain Academy course shows you how to build evals for your agent from the ground up, so you can measure its behavior systematically in LangSmith.
+
+You'll start with the parts every eval is built from, then write code-based evaluators for what you can verify deterministically and use LLM-as-a-judge for what code can't capture. You'll see how offline evals test changes before deployment and online evals monitor your agent in front of real users. You'll also build and run benchmarks with frameworks like Harbor, scoring the end state your agent leaves behind in isolated environments. By the end, you'll have a systematic way to measure whether your agent is improving over time.
+
+Chapters:
+0:00 Why agents break traditional software testing
+0:33 What evals let you measure
+0:45 The core components of an eval
+1:05 Choosing evaluators for offline and online evals
+1:28 Running benchmarks with Harbor
+
+Resources:
+→ Full Course on LangChain Academy: https://academy.langchain.com/courses/improving-agents-with-evals
+→ LangSmith Evaluation docs: https://docs.langchain.com/langsmith/evaluation
+→ LangSmith Evaluation quickstart: https://docs.langchain.com/langsmith/evaluation-quickstart
