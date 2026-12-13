@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "run_id": "49118507146",
+  "source_sha": "a6ae966c0f4677b4efc7386672a1dd14bdc04742",
+  "window": "2026-12-06/2026-12-13",
+  "artifacts": {
+    "gist": "Weekly_Gist/Weekly_Gist_2026-12-13.md",
+    "brief": "Weekly_Gist/Weekly_Brief_2026-12-13.md"
+  },
+  "generator_config": "config/generator.toml",
+  "files": {
+    "Weekly_Gist/Weekly_Brief_2026-12-13.md": "e632b2daf3157411534522c9c23416b03272dda6d987df7724d385e2f7757f2f",
+    "Weekly_Gist/Weekly_Gist_2026-12-13.md": "b84b4e99947f0467084efaee39fb751b6c64187906768835b85e5febb019782b",
+    "config/generator.toml": "49b194f37480503ffc57f63378bd2ef3f3013334094c4013a4bc348a2019e2c7",
+    "corpus/items.jsonl": "6d023c192bf6ac9b85bf7a774f9ec5ca078a0d737fd3d63ff0dee72897fb86df",
+    "corpus/payloads/arxiv_2612.16990.txt": "9ad631f8db41367b2781d6baf5688231c516e8ab16a358c1b5021f1ba8c92ce5",
+    "corpus/payloads/arxiv_2612.17071.txt": "16d8ead5db6c040444b34e3ba639ff96f568df3c373120429d867536c8e272ae",
+    "corpus/payloads/arxiv_2612.17126.txt": "bad3c23fc84fc15222f5b261e6cedead5c93a3792f3d477393674eadee5b2d2b",
+    "corpus/payloads/arxiv_2612.17284.txt": "865ec77abd4d23d0ccbad1c35f105fb17acfcac68ca9e965afec6493416dc11e",
+    "corpus/payloads/rss_urn_latent-space_post_post_a31d579b-d44b-4d9c-bc4e-493469d27fff.txt": "3550ccde9b1092e47efaa9f17ff9c34ea7998863108b2712a1be865e35edec3a",
+    "corpus/payloads/url-sha1_176d910dd2717b0b.txt": "6351a0f72d31c88c3e298b78d2dedd522b87063b8c1764fd22798dd050628271",
+    "corpus/payloads/youtube_-sltx43yKww.txt": "b068620f1d421a76142fe2f57eb8716fc5ba321aa28412f7167375b87c18b39a",
+    "corpus/payloads/youtube_TSuL6Z4rEHU.txt": "17c8f97004e458e63a61c3c1b16bb68acbb04a218c46b09ceda5dfb05ff30304",
+    "corpus/runs/Run_20261213T135857Z.json": "ca87ffa4f82f4ecc55d43c9964a84ff8d7aeece2ccf4e318729036f4101e47eb",
+    "corpus/runs/Run_20261213T135932Z.json": "06c4b8980bc4fbeb63ea91a4c366f1b2daf7f3ede77d57aab765e2554ba89465",
+    "corpus/selections/Selection_2026-12-13.jsonl": "d1e118c20246c98817e54f2df32a7db1920a191325244eb868248bff60831476"
+  }
+}

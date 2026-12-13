@@ -1,0 +1,20 @@
+LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents without spending months on the harness and runtime infrastructure. In this demo, a product manager describes a customer discovery agent in plain language and LangSmith Studio drafts and deploys it. A correction goes into the agent's memory for every future run, and the agent then moves into code to add a self-scheduling tool and a nightly dreaming job before it's redeployed with one command.
+
+Managed Agents bundles Deep Agents, an agent harness built for long-running tasks, with LangSmith Agent Server, with memory, schedules, and authentication built in. Managed Agents work with any model provider and run on LangSmith Cloud, your private cloud with BYOC, or self-hosted deployments.
+
+Chapters:
+0:00 What are persistent agents
+0:18 Introducing LangSmith Managed Agents
+0:31 A customer discovery agent for a product manager
+0:59 Build an agent in LangSmith Studio
+1:13 Teach the agent with memory
+1:41 Continue in code with self-scheduling and dreaming
+2:00 The agent at work in Slack
+2:21 Multiplayer auth and tracing every step
+2:54 Where Managed Agents run and how to try it
+
+Resources:
+→ LangSmith Managed Agents: https://www.langchain.com/langsmith/managed-agents
+→ Quickstart to build an agent in code: https://docs.langchain.com/langsmith/python/managed-deep-agents-quickstart
+→ Persistent Agent template: https://github.com/langchain-samples/Persistent-Agent
+→ Try today: https://smith.langchain.com/try/studio/

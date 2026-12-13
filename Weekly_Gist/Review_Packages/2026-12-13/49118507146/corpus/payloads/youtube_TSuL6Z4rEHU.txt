@@ -1,0 +1,37 @@
+Join the next AI Evals cohort: https://maven.com/parlance-labs/evals?promoCode=yt-2026
+
+Get the free AI evals guide: https://bit.ly/evals-guide
+
+Lotte Verheyden from Langfuse walks through how to use user signals to decide which traces to review during error analysis. She covers when to move past random sampling, why negative feedback alone gives you a distorted picture, the four types of user signals, designing your product so users leave signals as they work, and how to set it all up in Langfuse.
+
+Timestamps:
+0:00 Intro
+3:27 Setting up a Langfuse project for error analysis
+6:33 Where user signals fit in error analysis
+9:58 When random sampling stops being productive
+10:20 Why you shouldn’t only review negative feedback
+12:34 User signals are not quality scores
+15:47 Explicit ratings
+17:19 Behavioral signals
+18:41 Conversation signals
+19:29 Outcome signals
+20:15 Can agents leave signals too?
+21:57 Demo: detecting conversation signals with an evaluator
+27:05 Designing your product to capture more signals
+32:07 How scores work in Langfuse
+34:57 Demo: filtering traces by user feedback
+38:59 Auto-classifying traces by intent, outcome and issue
+40:32 Q&amp;A
+
+Connect with Hamel:
+Website ► https://hamel.dev
+LinkedIn ► https://www.linkedin.com/in/hamelhusain
+Twitter/X ► https://x.com/HamelHusain
+YouTube ► https://www.youtube.com/@hamelhusain7140
+
+Connect with Shreya:
+Website ► https://www.sh-reya.com
+LinkedIn ► https://www.linkedin.com/in/shrshn
+
+Connect with Lotte Verheyden:
+LinkedIn ► https://www.linkedin.com/in/lotteverheyden/
