@@ -1,0 +1,13 @@
+{
+  "kind": "generation",
+  "run_id": "20261220T054710Z",
+  "window": "2026-12-13/2026-12-20",
+  "started_at": "2026-12-20T05:47:10.555124Z",
+  "finished_at": "2026-12-20T05:56:09.857775Z",
+  "items_in_corpus": 113,
+  "items_after_prefilter": 111,
+  "items_after_prerank": 30,
+  "items_in_selection": 8,
+  "selection_path": "corpus/selections/Selection_2026-12-20.jsonl",
+  "gist_path": "Weekly_Gist/Weekly_Gist_2026-12-20.md"
+}
