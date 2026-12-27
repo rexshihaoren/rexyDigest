@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "run_id": "52070539271",
+  "source_sha": "4770ff4251959262191e97c17380e9720a08afdb",
+  "window": "2026-12-20/2026-12-27",
+  "artifacts": {
+    "gist": "Weekly_Gist/Weekly_Gist_2026-12-27.md",
+    "brief": "Weekly_Gist/Weekly_Brief_2026-12-27.md"
+  },
+  "generator_config": "config/generator.toml",
+  "files": {
+    "Weekly_Gist/Weekly_Brief_2026-12-27.md": "506b96f9ffe0ddbb8a090e451bc20c8f42c8468dcfd3bede4b0069d3ee432927",
+    "Weekly_Gist/Weekly_Gist_2026-12-27.md": "527ca33a15cdc531bd524815c2b3f90b166c5220540af518e3496d81ff75d839",
+    "config/generator.toml": "49b194f37480503ffc57f63378bd2ef3f3013334094c4013a4bc348a2019e2c7",
+    "corpus/items.jsonl": "a97026e93129e2b749cc3baaf75f6619e50b0345b2a90d0eda5aa6be6faa8352",
+    "corpus/payloads/arxiv_2612.40753.txt": "271683e311ace6dbe9b345c2617950aea9e17cc184b04142cb6b1d8286dd1c1f",
+    "corpus/payloads/arxiv_2612.40834.txt": "e51012e5f1c2222905e9ef69e04e182c19ae26b0eab0f7235485d2d0a99d9773",
+    "corpus/payloads/arxiv_2612.40861.txt": "3390f3045cf8a080fa9b5f4b75c1cb0f6a43094f3d4948592b327f40a820a876",
+    "corpus/payloads/arxiv_2612.41074.txt": "f1e76e2e32a66f0183ea21afe787c94bbfc192ba7ce7bec5e13df940c6816055",
+    "corpus/payloads/arxiv_2612.41273.txt": "c23311727478809b011e99e250db3a63057072e22b0d3fd283e4c638d597bdad",
+    "corpus/payloads/arxiv_2612.41447.txt": "ee4f37078940dc4bc6aef196c7303af39a16e375b87a07cb2ea10ee0599c69ac",
+    "corpus/payloads/arxiv_2612.41455.txt": "7add80637709a92d2d47349a1e28eeb8963ee63128282dfca0108aa37c3c02ff",
+    "corpus/payloads/rss_urn_latent-space_post_pod_ep_01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89.txt": "cf21ed7e3d8dabe2d2540504c81d76338e3118e456da444a5a8a7c371f83bb4c",
+    "corpus/runs/Run_20261227T064405Z.json": "9cc16b5e131995b7b1d4b02259c763aa67d0c81e5dea13033c8936c91bf3830a",
+    "corpus/runs/Run_20261227T064414Z.json": "9793dc71cb7e258b04e4a1d83a586db1df4bc299de693744edd5c17d64b0d2c4",
+    "corpus/selections/Selection_2026-12-27.jsonl": "1c7625e48195bf2c2fdd803af199fddc7f0ed930aebb296ce04ab54aa6396a03"
+  }
+}
